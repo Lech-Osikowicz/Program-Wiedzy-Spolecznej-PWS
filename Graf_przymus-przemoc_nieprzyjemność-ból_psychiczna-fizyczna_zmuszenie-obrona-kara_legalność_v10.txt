@@ -1,0 +1,111 @@
+  
+  LEGENDA:
+  
+  CHARAKTER PRZYMUSU:
+  	🎯 zmuszenie do czegoś,  🛡️ obrona,  ⚖️ kara
+  
+  LEGALNOŚĆ jako generalne zasady w prawie bez uwzględniania ustawy NK czyli o przeciwdziałaniu przemocy,
+             bo tam jest jeden bełkot fałszujący język polski i obraz rzeczywistości:
+  	✅ dozwolone o ile nie zakazane oraz za razem konieczne, usprawiedliwione i adekwatne,
+  		w przeciwnym razie zakazane, np. nieadekwatny przymus może być uznany za znęcanie
+  	❌ zakazane 
+  
+  Grafy nie opisują znęcania się, czyli zadawania bólu dla samego zadawania bólu bo nie jest ono przymusem.
+  Znęcanie się jest generalnie zakazane.
+  
+  Tortury są formą przymusu, ale są generalnie zakazane i nie ma ich na grafie.
+  
+  
+  GRAF 1 — Wychowanie dziecka po zakazie klapsa
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║  WYCHOWANIE DZIECKA   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                   ┌─────────────────────┴─────────────────────┐
+                   │                                           │
+                   ▼                                           ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗    
+     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║    
+     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║    
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣    
+     ║ • Autorytet           🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu   ️   🎯✅ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
+     ║ • Grożenie            🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ  
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║┌────────────────────────────╫─────────────────╫──────────────────────────┐║    │   
+     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯️✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅  ║       BO        ║ • Obrona z bólem     🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
+     ║└────────────────────────────╫─────────────────╫──────────────────────────┘║    ▼  
+     ╚═════════════════════════════╝                 ╚═══════════════════════════╝
+  
+  
+  GRAF 2 — Relacja dorosły-dorosły
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║   DOROŚLI - DOROŚLI   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                   ┌─────────────────────┴─────────────────────┐
+                   │                                           │
+                   ▼                                           ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗
+     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║
+     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣
+     ║ • Autorytet / Pozycja 🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯❌ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯❌ ║    │  
+     ║ • Groźba obrony       🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️❌ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Karanie średnie     ⚖️❌ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │   
+     ║│ • Zmuszenie z bólem  🎯❌ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯❌│║    │  największe
+     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  oddziaływanie
+     ║│ • Karanie z bólem    ⚖️❌ ║       BÓL       ║ • Karanie z bólem    ⚖️❌│║    │
+     ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼  
+     ╚════════════════════════════╝                 ╚════════════════════════════╝
+  
+  
+  GRAF 3 — Relacja państwo-obywatel/wróg (aparat władzy, prawa, wojska)
+  Państwo posiada ustawowy monopol na legalne stosowanie przymusu i przemocy.
+  
+                             ╔════════════════════════════╗
+                             ║          PRZYMUS           ║
+                             ║   PAŃSTWO - OBYWATEL/WRÓG  ║
+                             ╚══════════════╤═════════════╝
+                                            │
+                   ┌────────────────────────┴─────────────────────┐
+                   │                                              │
+                   ▼                                              ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗
+     ║        NIEPRZYJEMNOŚĆ       ║                 ║        NIEPRZYJEMNOŚĆ     ║
+     ║          PSYCHICZNA         ║                 ║           FIZYCZNA        ║
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣
+     ║ • Autorytet prawa     🎯✅ ║                 ║ • Autorytet siłowy   🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯✅ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
+     ║ • Grożenie sankcją    🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️✅ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️✅ ║    │  PRZECHODZI W BÓL 
+     ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │    
+     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖️✅│║    │  oddziaływanie
+     ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼   
+     ╚════════════════════════════╝                 ╚════════════════════════════╝
+  
+  
