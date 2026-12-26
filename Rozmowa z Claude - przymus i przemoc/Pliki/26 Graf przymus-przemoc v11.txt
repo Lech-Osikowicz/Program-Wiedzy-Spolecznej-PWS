@@ -1,0 +1,126 @@
+  
+  LEGENDA:
+  
+  CHARAKTER PRZYMUSU:
+  	🎯 zmuszenie do czegoś,  🛡️ obrona,  ⚖️ kara
+  
+  LEGALNOŚĆ (ogólne zasady, a nie porada prawna):
+  	✅ dozwolone, jeśli jest zarazem konieczne, adekwatne i usprawiedliwione
+  	🟡 zależy od sytuacji, wyjaśnienie pod grafem
+  	❌ zakazane
+  
+  Nadmiar bywa przestępstwem, np. zmuszaniem (art. 191 KK) albo naruszeniem nietykalności (art. 217 KK).
+  W rodzinie bolesny przymus może też uruchomić procedurę Niebieskiej Karty.
+  
+  Grafy nie opisują znęcania się, czyli zadawania bólu dla samego bólu, bo nie jest ono przymusem.
+  Znęcanie się jest zakazane.
+  
+  Tortury są formą przemocy, ale są zawsze zakazane i nie ma ich na grafach.
+  
+  Nie ma tu też grafu dla zmuszania samego siebie. Jest ono dozwolone i to od niego zaczyna się kultura.
+  
+  
+  GRAF 1 — Wychowanie dziecka po zakazie klapsa
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║  WYCHOWANIE DZIECKA   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                   ┌─────────────────────┴─────────────────────┐
+                   │                                           │
+                   ▼                                           ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗    
+     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║    
+     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║    
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣    
+     ║ • Autorytet           🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu   ️   🎯✅ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
+     ║ • Grożenie            🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ  
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║┌────────────────────────────╫─────────────────╫──────────────────────────┐║    │   
+     ║│ • Zmuszenie z bólem  🎯🟡 ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯️🟡│║    │  
+     ║│ • Obrona z bólem     🛡️✅  ║       BO        ║ • Obrona z bólem     🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️🟡 ║       BÓL       ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
+     ║└────────────────────────────╫─────────────────╫──────────────────────────┘║    ▼  
+     ╚═════════════════════════════╝                 ╚═══════════════════════════╝
+  
+  🟡 Zmuszenie z bólem: tylko w nagłej potrzebie, np. gdy trzeba szarpnąć dziecko wbiegające na jezdnię.
+  🟡 Karanie z bólem psychicznym: kodeks rodzinny wymaga poszanowania godności dziecka (art. 95), więc poniżać nie wolno.
+  
+  
+  GRAF 2 — Relacja dorosły-dorosły
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║   DOROŚLI - DOROŚLI   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                   ┌─────────────────────┴─────────────────────┐
+                   │                                           │
+                   ▼                                           ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗
+     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║
+     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣
+     ║ • Autorytet / Pozycja 🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯🟡 ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯🟡 ║    │  
+     ║ • Groźba obrony       🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️🟡 ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Karanie średnie     ⚖️🟡 ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │   
+     ║│ • Zmuszenie z bólem  🎯🟡 ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯❌│║    │  największe
+     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  oddziaływanie
+     ║│ • Karanie z bólem    ⚖️🟡 ║       BÓL       ║ • Karanie z bólem    ⚖️❌│║    │
+     ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼  
+     ╚════════════════════════════╝                 ╚════════════════════════════╝
+  
+  🟡 Zmuszenie z bólem psychicznym: bolesne ultimatum („przestań pić albo odchodzę”) jest dozwolone, groźba bezprawna i nękanie nie.
+  🟡 Blokada ruchu i zmuszenie do ruchu: tylko wyjątkowo, np. przy ujęciu sprawcy na gorącym uczynku (art. 243 KPK).
+  🟡 Karanie psychiczne: zależy od relacji. Szef może dać upomnienie lub naganę (art. 108 kodeksu pracy), a sąsiad sąsiada karać nie może.
+  
+  
+  GRAF 3 — Relacja państwo-obywatel (aparat władzy i prawa)
+  Państwo ma monopol na legalną przemoc. Wyjątki to m.in. obrona konieczna i ujęcie sprawcy.
+  
+                             ╔════════════════════════════╗
+                             ║          PRZYMUS           ║
+                             ║     PAŃSTWO - OBYWATEL     ║
+                             ╚══════════════╤═════════════╝
+                                            │
+                   ┌────────────────────────┴─────────────────────┐
+                   │                                              │
+                   ▼                                              ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗
+     ║        NIEPRZYJEMNOŚĆ       ║                 ║        NIEPRZYJEMNOŚĆ     ║
+     ║          PSYCHICZNA         ║                 ║           FIZYCZNA        ║
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣
+     ║ • Autorytet prawa     🎯✅ ║                 ║ • Autorytet siłowy   🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯✅ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
+     ║ • Grożenie sankcją    🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️🟡 ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️🟡 ║    │  PRZECHODZI W BÓL 
+     ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │    
+     ║│ • Zmuszenie z bólem  🎯🟡 ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖️❌│║    │  oddziaływanie
+     ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼   
+     ╚════════════════════════════╝                 ╚════════════════════════════╝
+  
+  🟡 Zmuszenie z bólem psychicznym: groźba kary może boleć, ale poniżanie i zastraszanie przy przesłuchaniu jest zakazane.
+  🟡 Karanie fizyczne: tylko ograniczenie lub pozbawienie wolności. Kary cielesne są zakazane (art. 40 Konstytucji).
+  
+  Wojna ma osobne przepisy i nie ma jej na tym grafie.
+  
