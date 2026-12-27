@@ -1,4 +1,4 @@
-[Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)\
+[Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)
 
 Rozwój mojej myśli:
  - [11.01.2019 post FB](https://www.facebook.com/Lech.Osikowicz/posts/780463888966773)
