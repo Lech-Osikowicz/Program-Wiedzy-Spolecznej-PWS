@@ -15,6 +15,31 @@ Gorąco polecam jego wykłady w formie filmów. Najlepiej zacząć od cyklu POJ�
 https://www.youtube.com/watch?v=C8dvEEQ_vmY&list=PLgVGQIw0qklRJa6fyo2Fml6RPfu2X8dYR&index=3
 
 DOROBEK PANA KRZYSZTOFA KARONIA:
+
+1) portal porządkujący historię sztuki:\
+   https://www.historiasztuki.com.pl/
+
+2) kanał na YT "program wiedzy społecznej - historia kultury i antykultury", a w nim m.in. cykle "Pojęcia podstawowe" oraz "Historia Marksizmu":\
+   https://www.youtube.com/@HISTORIASZTUKI2011/videos
+
+3) książka "historia antykultury":\
+   https://historiaantykultury.pl/static/10
+
+4) Ogromna ilość godzin wykładów i rozmów na te tematy:
+   - a) https://wiedzaspoleczna.pl/wyklady/
+   - b) https://www.youtube.com/results?search_query=krzysztof+karoń&sp=CAI%253D
+   - c) https://banbye.com/search?query=karoń
+   - d) https://www.youtube.com/@PROGRAMWIEDZYSPOLECZNEJ/playlists
+   - e) Zarchiwizowane nagrania:
+      - [2017 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyH9tzs2MSmn4ggUhxt8Slk2)
+      - [2018 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHd9krVoIYKTi5EAdRdGCgI)
+      - [2019 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyFinzJUQNl-vC8KnB1GmSmV)
+      - [2020 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyFjjySoXQSVmbfqOwogGcQk)
+      - [2021 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen)
+      - [2022 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB)
+
+
+DOROBEK PANA KRZYSZTOFA KARONIA:
 \
 1) portal porządkujący historię sztuki:\
 https://www.historiasztuki.com.pl/
