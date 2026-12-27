@@ -1,10 +1,10 @@
 [Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)\
 
 Rozwój mojej myśli:
- - [Mój pierwszy post na FB z definicją Alienacji rodzicielskiej](https://www.facebook.com/Lech.Osikowicz/posts/780463888966773)\
- - [Post FB 2](https://www.facebook.com/Lech.Osikowicz/posts/pfbid0262wPpMSzBxy5gF1b33PEy4wf2JVpNFAXGCeCW9HwSjUeWNK6pJk4uiKwoG5mnPXtl](https://www.facebook.com/Lech.Osikowicz/posts/pfbid0nGUWc5fFV5Li2egH5fHUA2hvXwEjaxgn1kjK7Fb6o79z3r8vurAwntCYU8bHdUnel)\
- - [Post FB 3](https://www.facebook.com/reel/1682117513060076/)\
- - [Post FB 4](https://www.facebook.com/Lech.Osikowicz/posts/pfbid0262wPpMSzBxy5gF1b33PEy4wf2JVpNFAXGCeCW9HwSjUeWNK6pJk4uiKwoG5mnPXtl)\
+ - [11.01.2019 post FB](https://www.facebook.com/Lech.Osikowicz/posts/780463888966773)
+ - [25.04.2020 post FB](https://www.facebook.com/Lech.Osikowicz/posts/1144856509194174)
+ - [09.07.2026 Post FB](https://www.facebook.com/reel/1682117513060076/)
+ - [24.10.2026 Post FB](https://www.facebook.com/Lech.Osikowicz/posts/pfbid0262wPpMSzBxy5gF1b33PEy4wf2JVpNFAXGCeCW9HwSjUeWNK6pJk4uiKwoG5mnPXtl)
 
 [Graf przymus-przemoc, nieprzyjemność-ból, psychiczna-fizyczna, zmuszenie-obrona-kara, legalność](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20przymus-przemoc,%20nieprzyjemność-ból,%20psychiczna-fizyczna,%20zmuszenie-obrona-kara,%20legalność%20v10.txt)
 
