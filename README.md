@@ -26,19 +26,14 @@ https://www.youtube.com/@HISTORIASZTUKI2011/videos
 https://historiaantykultury.pl/static/10
 
 4) Ogromna ilość godzin wykładów i rozmów na te tematy:
-https://wiedzaspoleczna.pl/wyklady/
-https://www.youtube.com/results?search_query=krzysztof+karoń&sp=CAI%253D
-https://banbye.com/search?query=karoń 
-https://www.youtube.com/@PROGRAMWIEDZYSPOLECZNEJ/playlists
-2017 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyH9tzs2MSmn4ggUhxt8Slk2
-2018 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyHd9krVoIYKTi5EAdRdGCgI
-2019 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyFinzJUQNl-vC8KnB1GmSmV
-2020 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyFjjySoXQSVmbfqOwogGcQk
-2021 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen
-2022 r.:
-https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB
+a) https://wiedzaspoleczna.pl/wyklady/
+b) https://www.youtube.com/results?search_query=krzysztof+karoń&sp=CAI%253D
+c) https://banbye.com/search?query=karoń 
+d) https://www.youtube.com/@PROGRAMWIEDZYSPOLECZNEJ/playlists
+e) Zarchiwizowane nagrania:
+[2017 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyH9tzs2MSmn4ggUhxt8Slk2)
+[2018 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHd9krVoIYKTi5EAdRdGCgI)
+[2019 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyFinzJUQNl-vC8KnB1GmSmV)
+[2020 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyFjjySoXQSVmbfqOwogGcQk)
+[2021 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen)
+[2022 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB)
