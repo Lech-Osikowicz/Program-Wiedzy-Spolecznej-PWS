@@ -1,6 +1,6 @@
 [Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)
 
-Rozwój mojej myśli:
+Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w historii edycji):
  - [11.01.2019 post FB](https://www.facebook.com/Lech.Osikowicz/posts/780463888966773)
  - [25.04.2020 post FB](https://www.facebook.com/Lech.Osikowicz/posts/1144856509194174)
  - [09.07.2026 Post FB](https://www.facebook.com/reel/1682117513060076/)
