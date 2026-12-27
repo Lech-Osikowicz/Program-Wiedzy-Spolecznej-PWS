@@ -15,7 +15,7 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
 
 ============================================================================
 
-Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
+Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt. marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
 
 Gorąco polecam jego wykłady w formie filmów. Najlepiej zacząć od cyklu POJĘCIA PODSTAWOWE (natura, zwierzę, człowiek, motywacja, mechanizm kultury - przymus, wartości, kultury dobre i złe, cywilizacja) w playliście PROGRAM WIEDZY SPOŁECZNEJ:\
 https://www.youtube.com/watch?v=C8dvEEQ_vmY&list=PLgVGQIw0qklRJa6fyo2Fml6RPfu2X8dYR&index=3
