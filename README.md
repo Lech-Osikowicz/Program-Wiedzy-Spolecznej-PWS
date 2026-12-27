@@ -7,7 +7,7 @@
 [Pouczająca rozmowa z Claude Opus 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
 
 
-============================================================================================================
+============================================================================================
 Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
 
 Gorąco polecam jego wykłady w formie filmów. Najlepiej zacząć od cyklu POJĘCIA PODSTAWOWE (natura, zwierzę, człowiek, motywacja, mechanizm kultury - przymus, wartości, kultury dobre i złe, cywilizacja) w playliście PROGRAM WIEDZY SPOŁECZNEJ:
