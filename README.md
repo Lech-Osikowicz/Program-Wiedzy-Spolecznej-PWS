@@ -11,4 +11,37 @@ Pouczająca rozmowa z Claude Opus 5.6 z maksymalnym poziomem myślenia głównie
 https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html
 
 
+============================================================================================================
+Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
 
+Gorąco polecam jego wykłady w formie filmów. Najlepiej zacząć od cyklu POJĘCIA PODSTAWOWE (natura, zwierzę, człowiek, motywacja, mechanizm kultury - przymus, wartości, kultury dobre i złe, cywilizacja) w playliście PROGRAM WIEDZY SPOŁECZNEJ:
+https://www.youtube.com/watch?v=C8dvEEQ_vmY&list=PLgVGQIw0qklRJa6fyo2Fml6RPfu2X8dYR&index=3
+
+DOROBEK PANA KRZYSZTOFA KARONIA:
+
+1) portal porządkujący historię sztuki:
+https://www.historiasztuki.com.pl/
+
+2) kanał na YT "program wiedzy społecznej - historia kultury i antykultury", a w nim m.in. cykle "Pojęcia podstawowe" oraz "Historia Marksizmu":
+https://www.youtube.com/@HISTORIASZTUKI2011/videos
+
+3) książka "historia antykulltury":
+https://historiaantykultury.pl/static/10
+
+4) Ogromna ilość godzin wykładów i rozmów na te tematy:
+https://wiedzaspoleczna.pl/wyklady/
+https://www.youtube.com/results?search_query=krzysztof+karoń&sp=CAI%253D
+https://banbye.com/search?query=karoń 
+https://www.youtube.com/@PROGRAMWIEDZYSPOLECZNEJ/playlists
+2017 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyH9tzs2MSmn4ggUhxt8Slk2
+2018 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyHd9krVoIYKTi5EAdRdGCgI
+2019 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyFinzJUQNl-vC8KnB1GmSmV
+2020 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyFjjySoXQSVmbfqOwogGcQk
+2021 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen
+2022 r.:
+https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB
