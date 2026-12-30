@@ -89,5 +89,5 @@ Nie obejmuje materiałów z Wikiźródeł w katalogu `wikisource_przemoc`. Zacho
 - Obrazki: licencje podane na ich stronach w Wikimedia Commons lub Wikiźródłach.
 
 Źródło: [Wikiźródła](https://pl.wikisource.org/). Autorzy są podani w historii edycji poszczególnych stron.
-Zmiany: strony zapisano do przeglądania offline, zmieniono linki, a część obrazków zmniejszono.
+Zmiany: strony zapisano do przeglądania offline, zmieniono linki, a obrazków nie zamieszczono.
 
