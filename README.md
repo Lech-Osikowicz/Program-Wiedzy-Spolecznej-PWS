@@ -23,7 +23,7 @@ Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc".
 [Wikiźródła online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
 <img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />\
-W polskiej martyrologii mamy ogromną skłonność do nazywania przemocą różnych aktów, których wrogowie dokonali na Polakach. Podobne akty dokonane przez Polaków na wrogach nazywamy zupełnie inaczej: obroną, walką, niszczeniem zła, oddawaniem życia, wyzwalaniem narodu, odzyskiwaniem niepodległości. To zrozumiałe, bo czujemy się niesprawiedliwie potraktowani oraz wykorzystujemy fakt, że nazwanie czegoś przemocą zależy od odczuć zmuszanego (jedynie zmuszany wie, czy go bolalo, a zmuszający może się tylko domyślać).
+W polskiej martyrologii mamy ogromną skłonność do nazywania przemocą różnych aktów, których wrogowie dokonali na Polakach. Podobne akty dokonane przez Polaków na wrogach nazywamy zupełnie inaczej: obroną, walką, niszczeniem zła, oddawaniem życia, wyzwalaniem narodu, odzyskiwaniem niepodległości. To zrozumiałe, bo czujemy się niesprawiedliwie potraktowani oraz wykorzystujemy fakt, że nazwanie czegoś przemocą zależy od odczuć zmuszanego (jedynie zmuszany wie, czy go bolało, a zmuszający może się tylko domyślać).
 Jednocześnie tak oczerniliśmy i zohydziliśmy to słowo, że bronimy się przed przypisaniem przemocy nam samym. Zmuszany, którego bolało, powie, że to była przemoc. Zmuszający często tak tego nie nazwie: stwierdzi, że wroga nie bolało albo że to była tylko obrona. Dlatego Polacy nazywają przemocą rozbiory, a własnej obrony zwykle już nie. Zaborcy przeciwnie: skłonni byli nazywać przemocą polski opór, a nie same rozbiory.
 Słowo to jest dziś tak nacechowane negatywnymi emocjami i posiada tak negatywny wydźwięk, że brakuje już zrozumienia, co naprawdę oznacza. Przykładem jest pieśń [„Krzyż za lud”](https://pl.wikisource.org/wiki/Krzy%C5%BC_za_lud) Marcelego Skałkowskiego:
 
@@ -43,7 +43,7 @@ Pieśń wzywa do użycia topora, ale przemocą nazywa tylko działania drugiej s
 
 
 <!-- ============================================================================ -->
-## Ogrom uporządkowanej wiedzy stanowiący bazę niniejszego opracowania
+## Ogrom uporządkowanej wiedzy, stanowiący bazę niniejszego opracowania oraz inspirację
 
 Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt. marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
 
