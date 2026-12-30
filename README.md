@@ -11,9 +11,9 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
  - [09.07.2026 Post FB](https://www.facebook.com/reel/1682117513060076/)
  - [24.10.2026 Post FB](https://www.facebook.com/Lech.Osikowicz/posts/pfbid0262wPpMSzBxy5gF1b33PEy4wf2JVpNFAXGCeCW9HwSjUeWNK6pJk4uiKwoG5mnPXtl)
 
-[Graf przymus-przemoc, nieprzyjemność-ból, psychiczna-fizyczna, zmuszenie-obrona-kara, legalność](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20przymus-przemoc,%20nieprzyjemność-ból,%20psychiczna-fizyczna,%20zmuszenie-obrona-kara,%20legalność%20v10.txt)
+[Grafy: przymus-przemoc, nieprzyjemność-ból, psychiczna-fizyczna, zmuszenie-obrona-kara, legalność](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20przymus-przemoc,%20nieprzyjemność-ból,%20psychiczna-fizyczna,%20zmuszenie-obrona-kara,%20legalność%20v10.txt)
 
-[Graf koła - przemoc, niszczenie więzi, alienacja rodzicielska](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20koła%20-%20przemoc,%20niszczenie%20więzi,%20alienacja%20rodzicielska%20v5.bmp)
+[Graf kołowy: Alienacja rodzicielska](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20koła%20-%20przemoc,%20niszczenie%20więzi,%20alienacja%20rodzicielska%20v5.bmp)
 
 ## Przemoc w języku polskim
 
