@@ -1,3 +1,5 @@
+## Pojęcia podstawowe i definicje
+
 [Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)
 
 Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w historii edycji):
@@ -10,12 +12,11 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
 
 [Graf koła - przemoc, niszczenie więzi, alienacja rodzicielska](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Graf%20koła%20-%20przemoc,%20niszczenie%20więzi,%20alienacja%20rodzicielska%20v5.bmp)
 
-[Pouczająca rozmowa z Claude Opus 5.5 i 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
+## Przemoc w języku polskim
 
-============================================================================
-### PRZEMOC W JĘZYKU POLSKIM
+1. [Pouczająca rozmowa z Claude Opus 5.5 i 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
 
-Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc". Jak używane było i jest ono w języku polskim? Czy znajdziemy w tej bazie przykład na potwierdzenie tezy, że istnieje przemoc konieczna, usprawiedliwiona i adekwatna?\
+2. Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc". Jak używane było i jest ono w języku polskim? Czy znajdziemy w tej bazie przykład na potwierdzenie tezy, że istnieje przemoc konieczna, usprawiedliwiona i adekwatna?\
 [Ściągnięte do projektu](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)\
 [Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
@@ -39,7 +40,8 @@ Pieśń wzywa do użycia topora, ale przemocą nazywa tylko działania drugiej s
 <!-- <img width="1115" height="1124" alt="image" src="https://github.com/user-attachments/assets/684a4e3a-d15c-4caa-a86a-0f5341548be3" /> -->
 
 
-============================================================================
+<!-- ============================================================================ -->
+## Ogrom uporządkowanej wiedzy stanowiący bazę niniejszego opracowania
 
 Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt. marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
 
