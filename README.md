@@ -16,6 +16,9 @@ Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc".
 [Ściągnięte do projektu](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)\
 [Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)
 
+<img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />
+
+
 ============================================================================
 
 Wszystko powyższe opracowałem zainspirowany wykładami Krzysztofa Karonia nt. marksizmu, antykultury i Gender, który sam o sobie mówił, że jest dyletantem i nie ma żadnego formalnego naukowego uprawnienia do wypowiada się w tych dziedzinach i dlatego od razu prosi o przejście do dyskusji o tematacie zamiast o nim.
