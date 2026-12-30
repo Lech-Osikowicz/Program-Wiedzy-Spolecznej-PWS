@@ -17,10 +17,10 @@ Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc".
 [Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
 <img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />\
-W polskiej martyrologii jest ogromna rozbieżność w nazywaniu przemocą aktów, jakie wykonali wrogowie na Polakach, a jakie wykonali sami Polacy na wrogach, przykład pieśni ["Krzyż za lud"](https://pl.wikisource.org/wiki/Krzy%C5%BC_za_lud)
-"... przemoc chłostać -
-Niszczyć przesąd, światło szerzyć —
-I w tej walce królom dostać, ..."
+W polskiej martyrologii jest ogromna rozbieżność w nazywaniu przemocą aktów, jakie wykonali wrogowie na Polakach, a jakie wykonali sami Polacy na wrogach, przykład pieśni ["Krzyż za lud"](https://pl.wikisource.org/wiki/Krzy%C5%BC_za_lud)\
+"... przemoc **chłostać** -\
+**Niszczyć** przesąd, światło szerzyć —\
+I w tej **walce królom dostać**, ..."
 
 <!-- <img width="1115" height="1124" alt="image" src="https://github.com/user-attachments/assets/684a4e3a-d15c-4caa-a86a-0f5341548be3" /> -->
 
