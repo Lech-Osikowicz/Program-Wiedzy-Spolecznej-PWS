@@ -25,7 +25,7 @@ Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc".
 [Ściągnięte do projektu](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)\
 [Wikiźródła online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
-<img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />\
+<img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />
 
 3.
 W polskiej martyrologii mamy ogromną skłonność do nazywania przemocą różnych aktów, których wrogowie dokonali na Polakach. Podobne akty dokonane przez Polaków na wrogach nazywamy zupełnie inaczej: obroną, walką, niszczeniem zła, oddawaniem życia, wyzwalaniem narodu, odzyskiwaniem niepodległości. To zrozumiałe, bo czujemy się niesprawiedliwie potraktowani oraz wykorzystujemy fakt, że nazwanie czegoś przemocą zależy od odczuć zmuszanego (jedynie zmuszany wie, czy go bolało, a zmuszający może się tylko domyślać).
