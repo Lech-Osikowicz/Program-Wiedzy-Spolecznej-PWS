@@ -1,3 +1,6 @@
+## Wersja html
+https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/strona/
+
 ## Pojęcia podstawowe i definicje
 
 [Pojęcia podstawowe i definicje](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Pojęcia%20podstawowe%20i%20definicje.txt)
