@@ -64,3 +64,4 @@ dd{margin:0;font:1.15rem/1.5 var(--antykwa)}
 .g .ar2::before{content:"";position:absolute;left:0;bottom:0;width:20px;height:16px;background:var(--sm);clip-path:polygon(0 0,100% 0,50% 100%)}
 .g .tak{background:#e6f3ea}.g .nie{background:#fbe6e3}
 .tab{margin-bottom:1rem}
+h1:not(:first-child){margin-top:6rem}
