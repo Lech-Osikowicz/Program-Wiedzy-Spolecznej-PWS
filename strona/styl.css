@@ -26,14 +26,41 @@ dt{font-weight:700}dt a{color:var(--cynober);text-decoration:none}dt a:hover{tex
 dd{margin:0;font:1.15rem/1.5 var(--antykwa)}
 .plik{font-size:.95rem}
 .tab{overflow-x:auto}
-.graf{border-collapse:separate;border-spacing:4px;width:100%;min-width:38rem;font-size:.95rem;line-height:1.35}
-.graf caption{font-weight:700;padding:.5rem;background:var(--atrament);color:#fff}
-.graf th{padding:.5rem;text-align:left;background:var(--lech)}
-.graf td{padding:.45rem .7rem;width:41%}
-.graf td b,.graf td>span{display:block}
-.graf td>span{font-size:.85rem}
-.tak{background:#e6f3ea}.nie{background:#fbe6e3}
-.przemoc th{background:var(--cynober);color:#fff;text-align:center;letter-spacing:.05em}
-.graf .sila{width:18%}
-td.sila{height:1px;background:linear-gradient(#f4f6fa,#e3b7af)}
-td.sila>div{display:flex;flex-direction:column;justify-content:space-between;height:100%;font-size:.88rem}
+.g{border-collapse:separate;border-spacing:0;width:100%;min-width:42rem;font-size:1rem;line-height:1.3}
+.g th,.g td{padding:.36rem .7rem;text-align:left}
+.g .tyt{background:var(--atrament);color:#fff;text-align:center}
+.g .kol th{background:#f8dd7c;background-clip:padding-box;border:solid #fff;border-width:4px 0;font-size:1.2rem;text-align:center}
+.g .kol .m{background:none}
+.g .n{box-shadow:inset 0 -3px #fff}
+.g .i{width:4.6rem;white-space:nowrap;text-align:center;box-shadow:inset 0 -3px #fff,inset 2px 0 #fff;padding-inline:.3rem}
+.ik{width:1.25em;height:1.25em;vertical-align:-.25em}
+.g .i .ik+.ik{margin-left:.35rem}
+.g .i .ik{display:inline-block}
+.g .p{box-shadow:none}
+.g .vn .n{box-shadow:none}
+.g .vn .i{box-shadow:inset 2px 0 #fff}
+.g .m{width:1.4rem;min-width:1.4rem;padding:0}
+.g .m1{width:calc(1.4rem + 10px);min-width:calc(1.4rem + 10px)}
+.g .s{width:9.6rem}
+.g td.s{padding-right:.4rem;height:1px;font-size:.88rem}
+.g td.s>div{display:flex;flex-direction:column;justify-content:space-between;height:100%}
+.g .s1{background:linear-gradient(var(--g0),var(--sm) var(--pol),var(--sr))}
+.g .s2{background:linear-gradient(var(--sr),var(--g1));border-top:5px solid var(--r)}
+.g td.s2>div{justify-content:flex-end}
+.g .f{width:10px;min-width:10px;padding:0}
+.g .v .f:first-child,.g .lab th,.g .dol td:first-child{border-left:5px solid var(--r)}
+.g .v .f:not(:first-child),.g .lab th,.g .dol td:first-child{border-right:5px solid var(--r)}
+.g .dol td{padding:0;height:10px}
+.g .dol td:first-child{border-bottom:5px solid var(--r)}
+.g .lab th{border-top:5px solid var(--r);padding:0;text-align:center;line-height:1}
+.g .lab .m{border-top:5px solid var(--r)}
+.g .lab span{display:inline-block}
+.g .lab th span{background:var(--r);color:#fff;font-size:.9rem;padding:.25rem 1rem .35rem;border-radius:0 0 6px 6px;margin-bottom:.35rem}
+.g .lab .s span{line-height:1.3}
+.g .ar{position:relative;width:28px;min-width:28px;padding:0}
+.g .ar2{border-top:5px solid var(--r)}
+.g .ar::after{content:"";position:absolute;left:6px;width:8px;top:0;bottom:0;background:var(--sm)}
+.g .ar2::after{top:-5px;bottom:15px}
+.g .ar2::before{content:"";position:absolute;left:0;bottom:0;width:20px;height:16px;background:var(--sm);clip-path:polygon(0 0,100% 0,50% 100%)}
+.g .tak{background:#e6f3ea}.g .nie{background:#fbe6e3}
+.tab{margin-bottom:1rem}
