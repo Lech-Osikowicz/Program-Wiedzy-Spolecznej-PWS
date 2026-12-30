@@ -44,4 +44,16 @@ DOROBEK PANA KRZYSZTOFA KARONIA:
       - [2021 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen)
       - [2022 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB)
 
+============================================================================
+## Licencja
+
+Licencja CC0 1.0 (plik LICENSE) dotyczy wyłącznie treści, których autorem jestem ja, czyli Lech Osikowicz.
+
+Nie obejmuje materiałów z Wikiźródeł w katalogu `wikisource_przemoc`. Zachowują one własny status prawny:
+- Teksty źródłowe: domena publiczna albo licencja podana na stronie danego tekstu.
+- Treści dodane przez społeczność Wikiźródeł: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
+- Obrazki: licencje podane na ich stronach w Wikimedia Commons lub Wikiźródłach.
+
+Źródło: [Wikiźródła](https://pl.wikisource.org/). Autorzy są podani w historii edycji poszczególnych stron.
+Zmiany: strony zapisano do przeglądania offline, zmieniono linki, a część obrazków zmniejszono.
 
