@@ -14,11 +14,13 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
 
 ## Przemoc w języku polskim
 
-1. [Pouczająca rozmowa z Claude Opus 5.5 i 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
+1. 
+[Pouczająca rozmowa z Claude Opus 5.5 i 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
 
-2. Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc". Jak używane było i jest ono w języku polskim? Czy znajdziemy w tej bazie przykład na potwierdzenie tezy, że istnieje przemoc konieczna, usprawiedliwiona i adekwatna?\
+2.
+Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc". Jak używane było i jest ono w języku polskim? Czy znajdziemy w tej bazie przykład na potwierdzenie tezy, że istnieje przemoc konieczna, usprawiedliwiona i adekwatna?\
 [Ściągnięte do projektu](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)\
-[Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
+[Wikiźródła online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
 <img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />\
 W polskiej martyrologii mamy ogromną skłonność do nazywania przemocą różnych aktów, których wrogowie dokonali na Polakach. Podobne akty dokonane przez Polaków na wrogach nazywamy zupełnie inaczej: obroną, walką, niszczeniem zła, oddawaniem życia, wyzwalaniem narodu, odzyskiwaniem niepodległości. To zrozumiałe, bo czujemy się niesprawiedliwie potraktowani oraz wykorzystujemy fakt, że nazwanie czegoś przemocą zależy od odczuć zmuszanego (jedynie zmuszany wie, czy go bolalo, a zmuszający może się tylko domyślać).
@@ -72,7 +74,6 @@ DOROBEK PANA KRZYSZTOFA KARONIA:
       - [2021 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyEIIdGh0kJRvBdJTgZBBGen)
       - [2022 r.](https://www.youtube.com/playlist?list=PL67W7GtYPeyHrXH7YPG1mj_m18UkSm-mB)
 
-============================================================================
 ## Licencja
 
 Licencja CC0 1.0 (plik LICENSE) dotyczy wyłącznie treści, których autorem jestem ja, czyli Lech Osikowicz.
