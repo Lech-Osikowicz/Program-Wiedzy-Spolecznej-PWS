@@ -12,7 +12,7 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
 
 [Pouczająca rozmowa z Claude Opus 5.5 i 5.6 z maksymalnym poziomem myślenia głównie na temat przemocy z której wynika, że modele SI są trenowane wg lewicowych przekonań. Rozmowa inspiruje także innym spojrzeniem i innymi ciekawymi wnioskami. Wskazała mi także nowe źródła informacji lub dezinformacji (co także jest wartościowe). Claude dał się przekonać do wielu moich tez i na końcu dał swoje wersje definicji](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/Rozmowa%20z%20Claude%20-%20przymus%20i%20przemoc/Rozmowa.html)
 
-[Wikiźródła/Wikisorce, cytaty w których wystąpiło słowo "przemoc"](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/Podstrony/index.html)
+[Wikiźródła/Wikisorce, cytaty w których wystąpiło słowo "przemoc"](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)
 
 ============================================================================
 
