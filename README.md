@@ -14,8 +14,8 @@ Rozwój mojej myśli (każdy post ma wiele edycji, które można zobaczyć w his
 
 Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc". Jak używane było i jest ono w języku polskim? Czy znajdziemy w tej bazie przykład na potwierdzenie tezy, że istnieje przemoc konieczna, usprawiedliwiona i adekwatna?\
 [Ściągnięte do projektu](https://lech-osikowicz.github.io/Program-Wiedzy-Spolecznej-PWS/wikisource_przemoc/index.html)\
-[Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)
-
+[Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
+Już na pierwszej stronie:\
 <img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />
 
 
