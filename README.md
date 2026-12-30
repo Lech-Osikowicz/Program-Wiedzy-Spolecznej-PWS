@@ -17,11 +17,11 @@ Wikiźródła/Wikisource, 3658 cytatów w których wystąpiło słowo "przemoc".
 [Wikiźródła Online](https://pl.wikisource.org/w/index.php?title=Specjalna:Szukaj&limit=500&search=przemoc)\
 Już na pierwszej stronie:\
 <img width="959" height="93" alt="image" src="https://github.com/user-attachments/assets/70184115-0822-409c-9e6c-1911151e8a68" />\
-W polskiej martyrologii mamy ogromną skłonność nazywania przemocą przeróżnych aktów dokonanych przez wrogów na Polakach oraz nazywania podobnch aktów zupełnie inaczej, jeżeli wykonali je Polacy na wrogach - jako obrona, walka, niszczenie zła, oddawanie życia, wyzwalanie narodu, uzyskiwanie niepodległości. To jest oczywiście zrozumiałe, że tak robimy, bo czujemy się niesprawiedliwie potraktowani oraz nazywanie danego aktu przemocą zależy od odczucia zmuszanego. Jeżeli zmuszanego bolało to powie, że to była przemoc, choć niekoniecznie zmuszający dokonujący tego aktu też nazwie ten akt przemocą, bo będzie twierdził, że wroga nie bolało albo że to była tylko obrona. Dlatego Polacy będą nazywali przemocą rozbiory, a własnej obrony nigdy nie nazwą przemocą, natomiast nasi rozbiorcy na odwrót - rozbiorów nie nazwą przemocą, a każdy akt obrony dokonany przez Polaków już tak.
-przykład pieśni ["Krzyż za lud"](https://pl.wikisource.org/wiki/Krzy%C5%BC_za_lud)\
+W polskiej martyrologii mamy ogromną skłonność nazywania przemocą przeróżnych aktów dokonanych przez wrogów na Polakach oraz nazywania podobnch aktów zupełnie inaczej, jeżeli wykonali je Polacy na wrogach - jako obrona, walka, niszczenie zła, oddawanie życia, wyzwalanie narodu, uzyskiwanie niepodległości. To jest oczywiście zrozumiałe, że tak robimy, bo czujemy się niesprawiedliwie potraktowani oraz nazywanie danego aktu przemocą zależy od odczucia zmuszanego. Jeżeli zmuszanego bolało to powie, że to była przemoc, choć niekoniecznie zmuszający dokonujący tego aktu też nazwie ten akt przemocą, bo będzie twierdził, że wroga nie bolało albo że to była tylko obrona. Dlatego Polacy będą nazywali przemocą rozbiory, a własnej obrony nigdy nie nazwą przemocą, natomiast nasi rozbiorcy na odwrót - rozbiorów nie nazwą przemocą, a każdy akt obrony dokonany przez Polaków już tak. Przykład pieśni ["Krzyż za lud"](https://pl.wikisource.org/wiki/Krzy%C5%BC_za_lud)\
 "... przemoc **chłostać** -\
 **Niszczyć** przesąd, światło szerzyć —\
 I w tej **walce królom dostać**, ..."
+Jednak, żeby odkłamać słowo przemoc, musimy mieć obiektywne definicje pozbawione emocji i subiektywizmu.
 
 <!-- <img width="1115" height="1124" alt="image" src="https://github.com/user-attachments/assets/684a4e3a-d15c-4caa-a86a-0f5341548be3" /> -->
 
