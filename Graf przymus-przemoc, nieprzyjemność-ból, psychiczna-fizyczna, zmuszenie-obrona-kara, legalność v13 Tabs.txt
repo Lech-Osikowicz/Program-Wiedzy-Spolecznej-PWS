@@ -130,7 +130,7 @@
  ╚══════════════════════════════╝                 ╚══════════════════════════════╝
   
 
-Spacje o różnej długości - pomoc dla ustawienia grafów:
+Pomoc dla ustawienia grafów - alternatywa dla tabulatorów - spacje o różnej długości:
 
   kod     szerokość   nazwa                             10 znaków
   ──────  ──────────  ────────────────────────────────  ──────────────────
@@ -151,4 +151,4 @@ Spacje o różnej długości - pomoc dla ustawienia grafów:
   202F    ok. 0,3     wąska, niełamliwa                 │          │
   200A    0,10-0,17   włosowa (hair space)              │          │
 
-Wersja 13 Tabs
+Wersja 13
