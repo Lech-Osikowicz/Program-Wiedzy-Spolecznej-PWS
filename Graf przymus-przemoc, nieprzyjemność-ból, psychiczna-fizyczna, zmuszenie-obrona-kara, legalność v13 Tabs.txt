@@ -1,0 +1,154 @@
+
+  LEGENDA:
+  
+  CHARAKTER PRZYMUSU:
+  	🎯 zmuszenie do czegoś,  🛡️ obrona,  ⚖️ kara
+  
+  LEGALNOŚĆ jako generalne zasady w prawie bez uwzględniania ustawy NK czyli o przeciwdziałaniu przemocy,
+             bo tam jest jeden bełkot fałszujący język polski i obraz rzeczywistości:
+  	✅ DOZWOLONE o ile łącznie:
+		- nie jest wprost zakazane 
+		- wynika z nadanych szczególnych uprawnień (np. władza rodzicielska)
+		- jest za razem konieczne, usprawiedliwione i adekwatne
+  	❌ w przeciwnym razie ZAKAZANE
+			np. nieadekwatny przymus może być uznany za znęcanie, co jest zakazane
+  
+  GROŹBA - zapowiedź, że zrobię komuś lub jego bliskim coś nieprzyjemnego, jeśli nie zrobi tego, czego chcę.
+             Jest przemocą wtedy, gdy boli już sam strach, a nie dlatego, że zapowiada ból.
+  	✅ DOZWOLONA: wolno grozić tylko tym, co wolno zrobić, i tylko w celu, do którego to służy
+			np. „oddaj, co ukradłeś, bo zgłoszę to na policję”
+  	❌ w przeciwnym razie ZAKAZANA
+			np. „oddaj mieszkanie, bo zgłoszę cię na policję”
+		Wyjątek: emocjonalna obrona przestraszonej osoby jest oceniana inaczej,
+			np. ktoś, kto w trakcie napadu krzyknął „zabiję cię”,
+			z wielkim prawdopodobieństwem nie zostanie ukarany (art. 25 § 1 i 3 KK)
+  
+  Grafy nie opisują znęcania się, czyli zadawania bólu dla samego zadawania bólu bo nie jest ono przymusem.
+  Znęcanie się jest generalnie zakazane.
+  
+  Tortury są formą przymusu, ale są generalnie zakazane i nie ma ich na grafie.
+
+  Grafy wyglądają dobrze w Notepad++
+
+  GRAF 1 — Relacja dorosły-dorosły
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║   DOROŚLI - DOROŚLI   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                 ┌───────────────────────┴───────────────────────┐
+                 │                                               │
+                 ▼                                               ▼
+ ╔══════════════════════════════╗                 ╔══════════════════════════════╗
+ ║        NIEPRZYJEMNOŚĆ        ║                 ║        NIEPRZYJEMNOŚĆ        ║
+ ║          PSYCHICZNA          ║                 ║           FIZYCZNA           ║
+ ╠══════════════════════════════╣                 ╠══════════════════════════════╣
+ ║ • Autorytet / Pozycja 🎯✅	║                 ║ • Autorytet przewagi 🎯✅	 ║    │  najmniejsze
+ ║ • Przekonywanie       🎯✅	║                 ║ • Blokada ruchu      🎯❌	 ║    │  oddziaływanie
+ ║ • Naciskanie słowem   🎯✅	║                 ║ • Zmuszenie do ruchu 🎯❌	 ║    │
+ ║ • Obrona lekka        🛡️ ✅	║                 ║ • Obrona lekka       🛡️ ✅	 ║    │
+ ║ • Karanie lekkie      ⚖️❌	║                 ║ • Karanie lekkie     ⚖️❌	 ║    │
+ ║ • Obrona średnia      🛡️ ✅	║                 ║ • Obrona średnia     🛡️ ✅	 ║    │  SIŁA PRZYMUSU ROŚNIE,
+ ║ • Karanie średnie     ⚖️❌	║                 ║ • Karanie średnie    ⚖️❌	 ║    │  A NIEPRZYJEMNOŚĆ
+ ║ • Groźba dozwolona    🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
+ ║ • Groźba zakazana     🎯❌	║                 ║                              ║    │
+ ║┌─────────────────────────────╫─────────────────╫─────────────────────────────┐║    │
+ ║│ • Groźba dozwolona   🎯✅	║                 ║                             │║    │
+ ║│ • Groźba zakazana    🎯❌	║     PRZEMOC     ║                             │║    │
+ ║│ • Zmuszenie z bólem  🎯❌	║        BO       ║ • Zmuszenie z bólem  🎯❌	│║    │  największe
+ ║│ • Obrona z bólem     🛡️ ✅	║       BÓL       ║ • Obrona z bólem     🛡️ ✅	│║    │  oddziaływanie
+ ║│ • Karanie z bólem    ⚖️❌	║                 ║ • Karanie z bólem    ⚖️❌	│║    │
+ ║└─────────────────────────────╫─────────────────╫─────────────────────────────┘║    ▼
+ ╚══════════════════════════════╝                 ╚══════════════════════════════╝
+  
+  
+  GRAF 2 — Wychowanie dziecka po zakazie klapsa
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║   WYCHOWANIE DZIECKA  ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                 ┌───────────────────────┴───────────────────────┐
+                 │                                               │
+                 ▼                                               ▼
+ ╔══════════════════════════════╗                 ╔══════════════════════════════╗
+ ║        NIEPRZYJEMNOŚĆ        ║                 ║        NIEPRZYJEMNOŚĆ        ║
+ ║          PSYCHICZNA          ║                 ║           FIZYCZNA           ║
+ ╠══════════════════════════════╣                 ╠══════════════════════════════╣
+ ║ • Autorytet           🎯✅	║                 ║ • Autorytet przewagi 🎯✅	 ║    │  najmniejsze
+ ║ • Przekonywanie       🎯✅	║                 ║ • Blokada ruchu      🎯✅	 ║    │  oddziaływanie
+ ║ • Naciskanie słowem   🎯✅	║                 ║ • Zmuszenie do ruchu 🎯✅	 ║    │
+ ║ • Obrona lekka        🛡️ ✅	║                 ║ • Obrona lekka       🛡️ ✅	 ║    │
+ ║ • Karanie lekkie      ⚖️✅	║                 ║ • Karanie lekkie     ⚖️❌	 ║    │
+ ║ • Obrona średnia      🛡️ ✅	║                 ║ • Obrona średnia     🛡️ ✅	 ║    │  SIŁA PRZYMUSU ROŚNIE,
+ ║ • Karanie średnie     ⚖️✅	║                 ║ • Karanie średnie    ⚖️❌	 ║    │  A NIEPRZYJEMNOŚĆ
+ ║ • Groźba dozwolona    🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
+ ║ • Groźba zakazana     🎯❌	║                 ║                              ║    │
+ ║┌─────────────────────────────╫─────────────────╫─────────────────────────────┐║    │
+ ║│ • Groźba dozwolona   🎯✅	║                 ║                             │║    │
+ ║│ • Groźba zakazana    🎯❌	║     PRZEMOC     ║                             │║    │
+ ║│ • Zmuszenie z bólem  🎯✅	║       BO        ║ • Zmuszenie z bólem  🎯✅	│║    │
+ ║│ • Obrona z bólem     🛡️ ✅	║       BÓL       ║ • Obrona z bólem     🛡️ ✅	│║    │  największe
+ ║│ • Karanie z bólem    ⚖️✅	║                 ║ • Karanie z bólem    ⚖️❌	│║    │  oddziaływanie
+ ║└─────────────────────────────╫─────────────────╫─────────────────────────────┘║    ▼
+ ╚══════════════════════════════╝                 ╚══════════════════════════════╝
+
+
+  GRAF 3 — Relacja państwo-obywatel/wróg
+  Państwo posiada ustawowy monopol na legalne stosowanie przymusu i przemocy przy pomocy całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
+  
+                          ╔═════════════════════════════╗
+                          ║           PRZYMUS           ║
+                          ║   PAŃSTWO - OBYWATEL/WRÓG   ║
+                          ╚══════════════╤══════════════╝
+                                         │
+                 ┌───────────────────────┴───────────────────────┐
+                 │                                               │
+                 ▼                                               ▼
+ ╔══════════════════════════════╗                 ╔══════════════════════════════╗
+ ║        NIEPRZYJEMNOŚĆ        ║                 ║        NIEPRZYJEMNOŚĆ        ║
+ ║          PSYCHICZNA          ║                 ║           FIZYCZNA           ║
+ ╠══════════════════════════════╣                 ╠══════════════════════════════╣
+ ║ • Autorytet prawa     🎯✅	║                 ║ • Autorytet siłowy   🎯✅	 ║    │  najmniejsze
+ ║ • Przekonywanie       🎯✅	║                 ║ • Blokada ruchu      🎯✅	 ║    │  oddziaływanie
+ ║ • Naciskanie słowem   🎯✅	║                 ║ • Zmuszenie do ruchu 🎯✅	 ║    │
+ ║ • Obrona lekka        🛡️ ✅	║                 ║ • Obrona lekka       🛡️ ✅	 ║    │
+ ║ • Karanie lekkie      ⚖️✅	║                 ║ • Karanie lekkie     ⚖️✅	 ║    │
+ ║ • Obrona średnia      🛡️ ✅	║                 ║ • Obrona średnia     🛡️ ✅	 ║    │  SIŁA PRZYMUSU ROŚNIE,
+ ║ • Karanie średnie     ⚖️✅	║                 ║ • Karanie średnie    ⚖️✅	 ║    │  A NIEPRZYJEMNOŚĆ
+ ║ • Groźba dozwolona    🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
+ ║ • Groźba zakazana     🎯❌	║                 ║                              ║    │
+ ║┌─────────────────────────────╫─────────────────╫─────────────────────────────┐║    │
+ ║│ • Groźba dozwolona   🎯✅	║                 ║                             │║    │
+ ║│ • Groźba zakazana    🎯❌	║     PRZEMOC     ║                             │║    │
+ ║│ • Zmuszenie z bólem  🎯✅	║        BO       ║ • Zmuszenie z bólem  🎯✅	│║    │
+ ║│ • Obrona z bólem     🛡️ ✅	║       BÓL       ║ • Obrona z bólem     🛡️ ✅	│║    │  największe
+ ║│ • Karanie z bólem    ⚖️✅	║                 ║ • Karanie z bólem    ⚖️✅	│║    │  oddziaływanie
+ ║└─────────────────────────────╫─────────────────╫─────────────────────────────┘║    ▼
+ ╚══════════════════════════════╝                 ╚══════════════════════════════╝
+  
+
+Spacje o różnej długości - pomoc dla ustawienia grafów:
+
+  kod     szerokość   nazwa                             10 znaków
+  ──────  ──────────  ────────────────────────────────  ──────────────────
+  3000    1,67        ideograficzna (chińska)           │　　　　　　　　　　│
+  2003    1,67        firetowa (em space)               │          │
+  2001    1,67        firetowa, wariant (em quad)       │          │
+  0020    1,00        ZWYKŁA SPACJA                     │          │
+  00A0    1,00        twarda, niełamliwa                │          │
+  2007    ok. 1       szerokości cyfry                  │          │
+  2002    0,83        półfiretowa (en space)            │          │
+  2000    0,83        półfiretowa, wariant (en quad)    │          │
+  2004    0,56        jedna trzecia firetu              │          │
+  2005    0,42        jedna czwarta firetu              │          │
+  205F    0,37        matematyczna                      │          │
+  2008    ok. 0,4     szerokości kropki                 │          │
+  2009    0,33        cienka (thin space)               │          │
+  2006    0,28        jedna szósta firetu               │          │
+  202F    ok. 0,3     wąska, niełamliwa                 │          │
+  200A    0,10-0,17   włosowa (hair space)              │          │
+
+Wersja 13 Tabs
