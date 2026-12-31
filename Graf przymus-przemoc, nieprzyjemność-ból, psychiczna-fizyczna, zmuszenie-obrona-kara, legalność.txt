@@ -1,4 +1,4 @@
-  
+
   LEGENDA:
   
   CHARAKTER PRZYMUSU:
@@ -6,48 +6,20 @@
   
   LEGALNOŚĆ jako generalne zasady w prawie bez uwzględniania ustawy NK czyli o przeciwdziałaniu przemocy,
              bo tam jest jeden bełkot fałszujący język polski i obraz rzeczywistości:
-  	✅ dozwolone o ile nie zakazane oraz za razem konieczne, usprawiedliwione i adekwatne,
-  		w przeciwnym razie zakazane, np. nieadekwatny przymus może być uznany za znęcanie
-  	❌ zakazane 
+  	✅ DOZWOLONE o ile łącznie:
+		- nie jest wprost zakazane 
+		- wynika z nadanych szczególnych uprawnień (np. władza rodzicielska)
+		- jest za razem konieczne, usprawiedliwione i adekwatne
+  	❌ w przeciwnym razie ZAKAZANE
+			np. nieadekwatny przymus może być uznany za znęcanie, co jest zakazane
   
   Grafy nie opisują znęcania się, czyli zadawania bólu dla samego zadawania bólu bo nie jest ono przymusem.
   Znęcanie się jest generalnie zakazane.
   
   Tortury są formą przymusu, ale są generalnie zakazane i nie ma ich na grafie.
-  
-  
-  GRAF 1 — Wychowanie dziecka po zakazie klapsa
-  
-                             ╔═══════════════════════╗
-                             ║        PRZYMUS        ║
-                             ║  WYCHOWANIE DZIECKA   ║
-                             ╚═══════════╤═══════════╝
-                                         │
-                   ┌─────────────────────┴─────────────────────┐
-                   │                                           │
-                   ▼                                           ▼
-     ╔═════════════════════════════╗                 ╔═══════════════════════════╗    
-     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║    
-     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║    
-     ╠═════════════════════════════╣                 ╠═══════════════════════════╣    
-     ║ • Autorytet           🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
-     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu   ️   🎯✅ ║    │  oddziaływanie 
-     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
-     ║ • Grożenie            🎯✅ ║                 ║                            ║    │
-     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
-     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
-     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ  
-     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
-     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
-     ║┌────────────────────────────╫─────────────────╫──────────────────────────┐║    │   
-     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯️✅│║    │  
-     ║│ • Obrona z bólem     🛡️✅  ║       BO        ║ • Obrona z bólem     🛡️✅│║    │  największe
-     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
-     ║└────────────────────────────╫─────────────────╫──────────────────────────┘║    ▼  
-     ╚═════════════════════════════╝                 ╚═══════════════════════════╝
-  
-  
-  GRAF 2 — Relacja dorosły-dorosły
+
+
+  GRAF 1 — Relacja dorosły-dorosły
   
                              ╔═══════════════════════╗
                              ║        PRZYMUS        ║
@@ -78,8 +50,39 @@
      ╚════════════════════════════╝                 ╚════════════════════════════╝
   
   
-  GRAF 3 — Relacja państwo-obywatel/wróg (aparat władzy, prawa, wojska)
-  Państwo posiada ustawowy monopol na legalne stosowanie przymusu i przemocy.
+  GRAF 2 — Wychowanie dziecka po zakazie klapsa
+  
+                             ╔═══════════════════════╗
+                             ║        PRZYMUS        ║
+                             ║  WYCHOWANIE DZIECKA   ║
+                             ╚═══════════╤═══════════╝
+                                         │
+                   ┌─────────────────────┴─────────────────────┐
+                   │                                           │
+                   ▼                                           ▼
+     ╔═════════════════════════════╗                 ╔═══════════════════════════╗    
+     ║       NIEPRZYJEMNOŚĆ        ║                 ║       NIEPRZYJEMNOŚĆ      ║    
+     ║         PSYCHICZNA          ║                 ║          FIZYCZNA         ║    
+     ╠═════════════════════════════╣                 ╠═══════════════════════════╣    
+     ║ • Autorytet           🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
+     ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu   ️   🎯✅ ║    │  oddziaływanie 
+     ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
+     ║ • Grożenie            🎯✅ ║                 ║                            ║    │
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ  
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║┌────────────────────────────╫─────────────────╫──────────────────────────┐║    │   
+     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯️✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅  ║       BO        ║ • Obrona z bólem     🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
+     ║└────────────────────────────╫─────────────────╫──────────────────────────┘║    ▼  
+     ╚═════════════════════════════╝                 ╚═══════════════════════════╝
+
+
+  GRAF 3 — Relacja państwo-obywatel/wróg
+  Państwo posiada ustawowy monopol na legalne stosowanie przymusu i przemocy przy pomocy całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
   
                              ╔════════════════════════════╗
                              ║          PRZYMUS           ║
@@ -109,3 +112,4 @@
      ╚════════════════════════════╝                 ╚════════════════════════════╝
   
   
+Wersja 11
