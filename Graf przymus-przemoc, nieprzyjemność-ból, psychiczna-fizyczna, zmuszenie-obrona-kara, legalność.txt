@@ -28,6 +28,7 @@
   
   Tortury są formą przymusu, ale są generalnie zakazane i nie ma ich na grafie.
 
+  Grafy wyglądają dobrze w Notepad++
 
   GRAF 1 — Relacja dorosły-dorosły
   
