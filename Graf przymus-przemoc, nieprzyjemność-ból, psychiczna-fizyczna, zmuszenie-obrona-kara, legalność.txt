@@ -13,6 +13,16 @@
   	❌ w przeciwnym razie ZAKAZANE
 			np. nieadekwatny przymus może być uznany za znęcanie, co jest zakazane
   
+  GROŹBA - zapowiedź, że zrobię komuś lub jego bliskim coś nieprzyjemnego, jeśli nie zrobi tego, czego chcę.
+             Jest przemocą wtedy, gdy boli już sam strach, a nie dlatego, że zapowiada ból.
+  	✅ DOZWOLONA: wolno grozić tylko tym, co wolno zrobić, i tylko w celu, do którego to służy
+			np. „oddaj, co ukradłeś, bo zgłoszę to na policję”
+  	❌ w przeciwnym razie ZAKAZANA
+			np. „oddaj mieszkanie, bo zgłoszę cię na policję”
+		Wyjątek: emocjonalna obrona przestraszonej osoby jest oceniana inaczej,
+			np. ktoś, kto w trakcie napadu krzyknął „zabiję cię”,
+			z wielkim prawdopodobieństwem nie zostanie ukarany (art. 25 § 1 i 3 KK)
+  
   Grafy nie opisują znęcania się, czyli zadawania bólu dla samego zadawania bólu bo nie jest ono przymusem.
   Znęcanie się jest generalnie zakazane.
   
@@ -36,16 +46,18 @@
      ║ • Autorytet / Pozycja 🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
      ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯❌ ║    │  oddziaływanie 
      ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯❌ ║    │  
-     ║ • Groźba obrony       🎯✅ ║                 ║                            ║    │
-     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
-     ║ • Karanie lekkie      ⚖️❌ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
-     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
-     ║ • Karanie średnie     ⚖️❌ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
-     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │
+     ║ • Karanie lekkie      ⚖️❌ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Karanie średnie     ⚖️❌ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Groźba dozwolona    🎯✅ ║                 ║                            ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba zakazana     🎯❌ ║                 ║                            ║    │  
      ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │   
-     ║│ • Zmuszenie z bólem  🎯❌ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯❌│║    │  największe
-     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  oddziaływanie
-     ║│ • Karanie z bólem    ⚖️❌ ║       BÓL       ║ • Karanie z bólem    ⚖️❌│║    │
+     ║│ • Groźba dozwolona   🎯✅ ║                 ║                           │║    │  
+     ║│ • Groźba zakazana    🎯❌ ║     PRZEMOC     ║                           │║    │  
+     ║│ • Zmuszenie z bólem  🎯❌ ║        BO       ║ • Zmuszenie z bólem  🎯❌│║    │  największe
+     ║│ • Obrona z bólem     🛡️✅ ║       BÓL       ║ • Obrona z bólem      🛡️✅│║    │  oddziaływanie
+     ║│ • Karanie z bólem    ⚖️❌ ║                 ║ • Karanie z bólem    ⚖️❌│║    │
      ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼  
      ╚════════════════════════════╝                 ╚════════════════════════════╝
   
@@ -67,16 +79,18 @@
      ║ • Autorytet           🎯✅ ║                 ║ • Autorytet przewagi 🎯✅ ║    │  najmniejsze
      ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu   ️   🎯✅ ║    │  oddziaływanie 
      ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
-     ║ • Grożenie            🎯✅ ║                 ║                            ║    │
-     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
-     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  SIŁA PRZYMUSU ROŚNIE,
-     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ  
-     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  PRZECHODZI W BÓL 
-     ║ • Groźba karalna      🎯❌ ║                 ║                            ║    │  
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️❌ ║    │  
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️❌ ║    │  A NIEPRZYJEMNOŚĆ  
+     ║ • Groźba dozwolona    🎯✅ ║                 ║                            ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba zakazana     🎯❌ ║                 ║                            ║    │  
      ║┌────────────────────────────╫─────────────────╫──────────────────────────┐║    │   
-     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯️✅│║    │  
-     ║│ • Obrona z bólem     🛡️✅  ║       BO        ║ • Obrona z bólem     🛡️✅│║    │  największe
-     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
+     ║│ • Groźba dozwolona   🎯✅ ║                 ║                           │║    │  
+     ║│ • Groźba zakazana    🎯❌ ║     PRZEMOC     ║                           │║    │  
+     ║│ • Zmuszenie z bólem  🎯✅ ║       BO        ║ • Zmuszenie z bólem  🎯️✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅  ║       BÓL       ║ • Obrona z bólem     🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║                 ║ • Karanie z bólem    ⚖❌│║    │  oddziaływanie
      ║└────────────────────────────╫─────────────────╫──────────────────────────┘║    ▼  
      ╚═════════════════════════════╝                 ╚═══════════════════════════╝
 
@@ -99,17 +113,20 @@
      ║ • Autorytet prawa     🎯✅ ║                 ║ • Autorytet siłowy   🎯✅ ║    │  najmniejsze
      ║ • Przekonywanie       🎯✅ ║                 ║ • Blokada ruchu      🎯✅ ║    │  oddziaływanie 
      ║ • Naciskanie słowem   🎯✅ ║                 ║ • Zmuszenie do ruchu 🎯✅ ║    │  
-     ║ • Grożenie sankcją    🎯✅ ║                 ║                            ║    │
-     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │  
-     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️✅ ║    │  SIŁA PRZYMUSU ROŚNIE,
-     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  A NIEPRZYJEMNOŚĆ
-     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️✅ ║    │  PRZECHODZI W BÓL 
+     ║ • Obrona lekka        🛡️✅ ║                 ║ • Obrona lekka        🛡️✅ ║    │
+     ║ • Karanie lekkie      ⚖️✅ ║                 ║ • Karanie lekkie     ⚖️✅ ║    │  
+     ║ • Obrona średnia      🛡️✅ ║                 ║ • Obrona średnia      🛡️✅ ║    │  SIŁA PRZYMUSU ROŚNIE,
+     ║ • Karanie średnie     ⚖️✅ ║                 ║ • Karanie średnie    ⚖️✅ ║    │  A NIEPRZYJEMNOŚĆ
+     ║ • Groźba dozwolona    🎯✅ ║                 ║                            ║    │  PRZECHODZI W BÓL 
+     ║ • Groźba zakazana     🎯❌ ║                 ║                            ║    │  
      ║┌───────────────────────────╫─────────────────╫───────────────────────────┐║    │    
-     ║│ • Zmuszenie z bólem  🎯✅ ║     PRZEMOC     ║ • Zmuszenie z bólem  🎯✅│║    │  
-     ║│ • Obrona z bólem     🛡️✅ ║        BO       ║ • Obrona z bólem      🛡️✅│║    │  największe
-     ║│ • Karanie z bólem    ⚖️✅ ║       BÓL       ║ • Karanie z bólem    ⚖️✅│║    │  oddziaływanie
+     ║│ • Groźba dozwolona   🎯✅ ║                 ║                           │║    │  
+     ║│ • Groźba zakazana    🎯❌ ║     PRZEMOC     ║                           │║    │  
+     ║│ • Zmuszenie z bólem  🎯✅ ║        BO       ║ • Zmuszenie z bólem  🎯✅│║    │  
+     ║│ • Obrona z bólem     🛡️✅ ║       BÓL       ║ • Obrona z bólem      🛡️✅│║    │  największe
+     ║│ • Karanie z bólem    ⚖️✅ ║                 ║ • Karanie z bólem    ⚖️✅│║    │  oddziaływanie
      ║└───────────────────────────╫─────────────────╫───────────────────────────┘║    ▼   
      ╚════════════════════════════╝                 ╚════════════════════════════╝
   
   
-Wersja 11
+Wersja 12
