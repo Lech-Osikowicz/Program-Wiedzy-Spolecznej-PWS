@@ -131,9 +131,9 @@
  ║ • Karanie lekkie      ⚖️✅	║                 ║ • Karanie lekkie     ⚖️✅	 ║    │
  ║ • Obrona średnia      🛡️ ✅	║                 ║ • Obrona średnia     🛡️ ✅	 ║    │  SIŁA PRZYMUSU ROŚNIE,
  ║ • Karanie średnie     ⚖️✅	║                 ║ • Karanie średnie    ⚖️✅	 ║    │  A NIEPRZYJEMNOŚĆ
- ║ • Groźba dozwolona    🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
+ ║ • Groźba nieprzyjemna 🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
  ║┌─────────────────────────────╫─────────────────╫─────────────────────────────┐║    │
- ║│ • Groźba dozwolona   🎯✅	║     PRZEMOC     ║                             │║    │
+ ║│ • Groźba z bólem     🎯✅	║     PRZEMOC     ║                             │║    │
  ║│ • Zmuszenie z bólem  🎯✅	║       BO        ║ • Zmuszenie z bólem  🎯✅	│║    │
  ║│ • Obrona z bólem     🛡️ ✅	║       BÓL       ║ • Obrona z bólem     🛡️ ✅	│║    │  największe
  ║│ • Karanie z bólem    ⚖️✅	║                 ║ • Karanie z bólem    ⚖️✅	│║    │  oddziaływanie
