@@ -153,4 +153,4 @@ Pomoc dla ustawienia grafów - alternatywa dla tabulatorów - spacje o różnej 
   202F    ok. 0,3     wąska, niełamliwa                 │          │
   200A    0,10-0,17   włosowa (hair space)              │          │
 
-Wersja 14
+Wersja 15
