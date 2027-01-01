@@ -97,8 +97,10 @@
 
 
   GRAF 3 — Relacja państwo-obywatel/wróg
-  Państwo posiada ustawowy monopol na legalne stosowanie przymusu i przemocy przy pomocy całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
-  
+  Państwo może stosować przymus i przemoc tylko w granicach prawa, choć ustawy nie nazywają
+  tej przemocy przemocą, lecz np. „środkami przymusu bezpośredniego”. Robi to przy pomocy
+  całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
+
                           ╔═════════════════════════════╗
                           ║           PRZYMUS           ║
                           ║   PAŃSTWO - OBYWATEL/WRÓG   ║
