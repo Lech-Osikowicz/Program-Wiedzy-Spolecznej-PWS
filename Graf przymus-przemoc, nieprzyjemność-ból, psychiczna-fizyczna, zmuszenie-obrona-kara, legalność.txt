@@ -97,9 +97,12 @@
 
 
   GRAF 3 — Relacja państwo-obywatel/wróg
-  Państwo może stosować przymus i przemoc tylko w granicach prawa, choć ustawy nie nazywają
-  tej przemocy przemocą, lecz np. „środkami przymusu bezpośredniego”. Robi to przy pomocy
-  całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
+	Państwo może stosować przymus i przemoc tylko w granicach prawa, choć ustawy nie nazywają
+	tej przemocy przemocą, lecz np. „środkami przymusu bezpośredniego”. Robi to przy pomocy
+	całego aparatu władzy (prawo, instytucje państwowe, policja, wojsko).
+
+	Graf pokazuje tylko to, do czego państwo ma prawo. Każda pozycja staje się zakazana,
+	gdy organ lub funkcjonariusz państwowy stosuje ją poza granicami prawa.
 
                           ╔═════════════════════════════╗
                           ║           PRZYMUS           ║
@@ -121,10 +124,8 @@
  ║ • Obrona średnia      🛡️ ✅	║                 ║ • Obrona średnia     🛡️ ✅	 ║    │  SIŁA PRZYMUSU ROŚNIE,
  ║ • Karanie średnie     ⚖️✅	║                 ║ • Karanie średnie    ⚖️✅	 ║    │  A NIEPRZYJEMNOŚĆ
  ║ • Groźba dozwolona    🎯✅	║                 ║                              ║    │  PRZECHODZI W BÓL
- ║ • Groźba zakazana     🎯❌	║                 ║                              ║    │
  ║┌─────────────────────────────╫─────────────────╫─────────────────────────────┐║    │
- ║│ • Groźba dozwolona   🎯✅	║                 ║                             │║    │
- ║│ • Groźba zakazana    🎯❌	║     PRZEMOC     ║                             │║    │
+ ║│ • Groźba dozwolona   🎯✅	║     PRZEMOC     ║                             │║    │
  ║│ • Zmuszenie z bólem  🎯✅	║       BO        ║ • Zmuszenie z bólem  🎯✅	│║    │
  ║│ • Obrona z bólem     🛡️ ✅	║       BÓL       ║ • Obrona z bólem     🛡️ ✅	│║    │  największe
  ║│ • Karanie z bólem    ⚖️✅	║                 ║ • Karanie z bólem    ⚖️✅	│║    │  oddziaływanie
@@ -153,4 +154,4 @@ Pomoc dla ustawienia grafów - alternatywa dla tabulatorów - spacje o różnej 
   202F    ok. 0,3     wąska, niełamliwa                 │          │
   200A    0,10-0,17   włosowa (hair space)              │          │
 
-Wersja 15
+Wersja 16
